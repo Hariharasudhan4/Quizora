@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quizora | Login</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="auth-page">
+    <div id="tsparticles" class="particles-bg" aria-hidden="true"></div>
+    <button id="darkToggle" class="dark-toggle" aria-label="Toggle dark mode">🌙</button>
+    <div class="glass-container">
+        <div class="auth-layout">
+            <div class="auth-visual">
+                <img src="assets/login-bg.png" alt="Quiz Illustration" id="loginImg">
+                <div class="floating-brain" aria-hidden="true">🧠</div>
+                <div class="floating-qs" aria-hidden="true"><span>?</span><span>?</span><span>?</span></div>
+                <div class="visual-overlay">
+                    <h1>Boost Your Knowledge</h1>
+                    <p>Experience the most interactive quiz platform designed for thinkers.</p>
+                </div>
+
+                <div class="stats">
+                    <div class="stat">
+                        <div class="stat-value">10,000+</div>
+                        <div class="stat-label">Students</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">500+</div>
+                        <div class="stat-label">Quizzes</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">95%</div>
+                        <div class="stat-label">Success Rate</div>
+                    </div>
+                </div>
+
+                <div class="feature-badges">
+                    <span>🚀 Learn Faster</span>
+                    <span>🏆 Compete Globally</span>
+                    <span>📚 Master Every Subject</span>
+                </div>
+            </div>
+            <div class="auth-form-container">
+                <div class="form-header">
+                    <h2 id="formTitle">Welcome Back</h2>
+                    <p id="formSubtitle">Please enter your details to continue</p>
+                </div>
+
+                <form id="authForm">
+                    <div class="input-group">
+                        <label for="username">Username</label>
+                        <input type="text" id="username" placeholder="Enter username" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="password">Password</label>
+                        <div class="password-wrap">
+                            <input type="password" id="password" placeholder="••••••••" required>
+                            <button type="button" id="togglePassword" class="eye-btn" aria-label="Show password">👁️</button>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-primary" id="submitBtn">Login</button>
+
+                    <div class="social-login">
+                        <button type="button" class="btn-social google" id="googleLogin">Continue with Google</button>
+                        <button type="button" class="btn-social github" id="githubLogin">Continue with GitHub</button>
+                    </div>
+                </form>
+
+                <div class="form-footer">
+                    <p id="toggleText">Don't have an account? <span id="authToggle">Sign Up</span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast" class="toast"></div>
+
+    <div id="loadingOverlay" class="loading-overlay hidden">
+        <div class="loader">
+            <div class="logo">Q</div>
+            <div class="spinner"></div>
+            <div class="loading-text">Quizora Loading...</div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,1340 @@
+{
+  "users": [
+    {
+      "id": "1781709408454",
+      "username": "hariharasudhanchandrasekaran@gmail.com",
+      "password": "$2b$10$JOChK2RaaYOCyXHetemqw.SDQ7AoT/PEjDef8EamB1afY9XGmpMbO"
+    },
+    {
+      "id": "1781933694059",
+      "username": "hariharasudhan@gmail.com",
+      "password": "$2b$10$DCOI8S5vhUtK28XsHWrimuhb0YWZwUbrNxu5mgyjxJbDO2/VRbG/u"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "title": "Web Development",
+      "image": "assets/web-dev.png",
+      "description": "Master HTML, CSS, and Modern JavaScript.",
+      "time_limit": 300,
+      "questions": [
+        {
+          "id": 1,
+          "text": "What does HTML stand for?",
+          "options": [
+            "Hyper Text Markup Language",
+            "Hyper Tool Multi Language",
+            "High Tech Modern Language",
+            "Hyper Text Style"
+          ],
+          "answer": "Hyper Text Markup Language"
+        },
+        {
+          "id": 2,
+          "text": "Which property is used to change background color in CSS?",
+          "options": [
+            "color",
+            "background-color",
+            "bgcolor",
+            "fill"
+          ],
+          "answer": "background-color"
+        },
+        {
+          "id": 3,
+          "text": "Which tag is used for the largest heading?",
+          "options": [
+            "<head>",
+            "<h6>",
+            "<h1>",
+            "<header>"
+          ],
+          "answer": "<h1>"
+        },
+        {
+          "id": 4,
+          "text": "What is the correct way to write a JavaScript array?",
+          "options": [
+            "var colors = 1 = ('red'), 2 = ('green')",
+            "var colors = ['red', 'green', 'blue']",
+            "var colors = 'red', 'green', 'blue'",
+            "var colors = (1:'red', 2:'green')"
+          ],
+          "answer": "var colors = ['red', 'green', 'blue']"
+        },
+        {
+          "id": 5,
+          "text": "Which event occurs when the user clicks on an HTML element?",
+          "options": [
+            "onmouseclick",
+            "onchange",
+            "onclick",
+            "onmouseover"
+          ],
+          "answer": "onclick"
+        },
+        {
+          "id": 6,
+          "text": "How do you declare a JavaScript variable?",
+          "options": [
+            "v carName",
+            "variable carName",
+            "var carName",
+            "set carName"
+          ],
+          "answer": "var carName"
+        },
+        {
+          "id": 7,
+          "text": "Which operator is used to assign a value to a variable?",
+          "options": [
+            "*",
+            "=",
+            "-",
+            "x"
+          ],
+          "answer": "="
+        },
+        {
+          "id": 8,
+          "text": "What is the default display value of a <div>?",
+          "options": [
+            "inline",
+            "flex",
+            "block",
+            "inline-block"
+          ],
+          "answer": "block"
+        },
+        {
+          "id": 9,
+          "text": "Which HTML attribute is used to define inline styles?",
+          "options": [
+            "class",
+            "font",
+            "styles",
+            "style"
+          ],
+          "answer": "style"
+        },
+        {
+          "id": 10,
+          "text": "Which character is used to indicate an end tag?",
+          "options": [
+            "<",
+            "/",
+            "*",
+            "^"
+          ],
+          "answer": "/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Python Programming",
+      "image": "assets/python.png",
+      "description": "Test your Python basics, loops, and data structures.",
+      "time_limit": 300,
+      "questions": [
+        {
+          "id": 11,
+          "text": "What is the correct file extension for Python files?",
+          "options": [
+            ".pt",
+            ".py",
+            ".pyt",
+            ".python"
+          ],
+          "answer": ".py"
+        },
+        {
+          "id": 12,
+          "text": "How do you create a variable with the numeric value 5?",
+          "options": [
+            "x = 5",
+            "x = int(5)",
+            "Both are correct",
+            "x == 5"
+          ],
+          "answer": "Both are correct"
+        },
+        {
+          "id": 13,
+          "text": "What is the output of print(2**3)?",
+          "options": [
+            "6",
+            "8",
+            "9",
+            "5"
+          ],
+          "answer": "8"
+        },
+        {
+          "id": 14,
+          "text": "Which method can be used to remove any whitespace from both the beginning and the end of a string?",
+          "options": [
+            "trim()",
+            "strip()",
+            "len()",
+            "cut()"
+          ],
+          "answer": "strip()"
+        },
+        {
+          "id": 15,
+          "text": "How do you start a for loop in Python?",
+          "options": [
+            "for x in y:",
+            "for each x in y:",
+            "for (x in y)",
+            "while x in y:"
+          ],
+          "answer": "for x in y:"
+        },
+        {
+          "id": 16,
+          "text": "Which collection is ordered, changeable, and allows duplicate members?",
+          "options": [
+            "Set",
+            "Dictionary",
+            "Tuple",
+            "List"
+          ],
+          "answer": "List"
+        },
+        {
+          "id": 17,
+          "text": "How do you insert items into a list?",
+          "options": [
+            "append()",
+            "add()",
+            "insert()",
+            "push()"
+          ],
+          "answer": "append()"
+        },
+        {
+          "id": 18,
+          "text": "Which statement is used to stop a loop?",
+          "options": [
+            "exit",
+            "stop",
+            "break",
+            "return"
+          ],
+          "answer": "break"
+        },
+        {
+          "id": 19,
+          "text": "How do you define a function in Python?",
+          "options": [
+            "def myFunction():",
+            "function myFunction():",
+            "create myFunction():",
+            "func myFunction():"
+          ],
+          "answer": "def myFunction():"
+        },
+        {
+          "id": 20,
+          "text": "What is the correct syntax to output 'Hello World' in Python?",
+          "options": [
+            "echo('Hello World')",
+            "p('Hello World')",
+            "print('Hello World')",
+            "console.log('Hello World')"
+          ],
+          "answer": "print('Hello World')"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Cyber Security",
+      "image": "assets/cyber-security.png",
+      "description": "Basics of networking, encryption, and security protocols.",
+      "time_limit": 300,
+      "questions": [
+        {
+          "id": 21,
+          "text": "What does VPN stand for?",
+          "options": [
+            "Virtual Private Network",
+            "Variable Public Network",
+            "Virtual Personal Node",
+            "Visual Private Network"
+          ],
+          "answer": "Virtual Private Network"
+        },
+        {
+          "id": 22,
+          "text": "Which of the following is a strong password?",
+          "options": [
+            "password123",
+            "12345678",
+            "Blue@89#Sky!",
+            "admin"
+          ],
+          "answer": "Blue@89#Sky!"
+        },
+        {
+          "id": 23,
+          "text": "What is the primary goal of phishing?",
+          "options": [
+            "Speed up internet",
+            "Steal sensitive data",
+            "Clean viruses",
+            "Block ads"
+          ],
+          "answer": "Steal sensitive data"
+        },
+        {
+          "id": 24,
+          "text": "Which protocol is used for secure web browsing?",
+          "options": [
+            "HTTP",
+            "FTP",
+            "HTTPS",
+            "SMTP"
+          ],
+          "answer": "HTTPS"
+        },
+        {
+          "id": 25,
+          "text": "What is malware?",
+          "options": [
+            "Good software",
+            "Malicious software",
+            "Hardware tool",
+            "Cloud storage"
+          ],
+          "answer": "Malicious software"
+        },
+        {
+          "id": 26,
+          "text": "What does '2FA' stand for?",
+          "options": [
+            "Two Factor Authentication",
+            "Two File Access",
+            "Timed Fast Access",
+            "Twice Factor Auth"
+          ],
+          "answer": "Two Factor Authentication"
+        },
+        {
+          "id": 27,
+          "text": "A 'firewall' in computer networking is used for?",
+          "options": [
+            "Heating",
+            "Security",
+            "Storage",
+            "Monitoring speed"
+          ],
+          "answer": "Security"
+        },
+        {
+          "id": 28,
+          "text": "Which of these is an example of an asymmetric encryption algorithm?",
+          "options": [
+            "DES",
+            "AES",
+            "RSA",
+            "Blowfish"
+          ],
+          "answer": "RSA"
+        },
+        {
+          "id": 29,
+          "text": "Social engineering refers to?",
+          "options": [
+            "Building computers",
+            "Manipulating people",
+            "Writing code",
+            "Fixing networks"
+          ],
+          "answer": "Manipulating people"
+        },
+        {
+          "id": 30,
+          "text": "What is the process of converting readable data into unreadable code?",
+          "options": [
+            "Decryption",
+            "Encoding",
+            "Encryption",
+            "Compression"
+          ],
+          "answer": "Encryption"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "C++ Programming",
+      "image": "https://cdn-icons-png.flaticon.com/512/6132/6132222.png",
+      "description": "Standard C++ features, pointers, and memory management.",
+      "time_limit": 300,
+      "questions": [
+        {
+          "id": 31,
+          "text": "Who invented C++?",
+          "options": [
+            "Bjarne Stroustrup",
+            "Dennis Ritchie",
+            "James Gosling",
+            "Guido van Rossum"
+          ],
+          "answer": "Bjarne Stroustrup"
+        },
+        {
+          "id": 32,
+          "text": "Which operator is used to access members of a structure through a pointer?",
+          "options": [
+            ".",
+            "->",
+            "*",
+            "&"
+          ],
+          "answer": "->"
+        },
+        {
+          "id": 33,
+          "text": "What is the size of 'char' data type in C++?",
+          "options": [
+            "1 byte",
+            "2 bytes",
+            "4 bytes",
+            "8 bytes"
+          ],
+          "answer": "1 byte"
+        },
+        {
+          "id": 34,
+          "text": "In C++, which keyword is used to allocate memory dynamically?",
+          "options": [
+            "malloc",
+            "alloc",
+            "new",
+            "create"
+          ],
+          "answer": "new"
+        },
+        {
+          "id": 35,
+          "text": "Which loop is guaranteed to execute at least once?",
+          "options": [
+            "for",
+            "while",
+            "do-while",
+            "None"
+          ],
+          "answer": "do-while"
+        },
+        {
+          "id": 36,
+          "text": "What is a 'pointer' in C++?",
+          "options": [
+            "A variable that stores address",
+            "A variable that stores data",
+            "A keyword",
+            "An operator"
+          ],
+          "answer": "A variable that stores address"
+        },
+        {
+          "id": 37,
+          "text": "Which header file is used for Input/Output in C++?",
+          "options": [
+            "<conio.h>",
+            "<stdio.h>",
+            "<iostream>",
+            "<string.h>"
+          ],
+          "answer": "<iostream>"
+        },
+        {
+          "id": 38,
+          "text": "How do you start a single line comment in C++?",
+          "options": [
+            "/*",
+            "//",
+            "#",
+            "!!"
+          ],
+          "answer": "//"
+        },
+        {
+          "id": 39,
+          "text": "Which keyword is used to create a class in C++?",
+          "options": [
+            "struct",
+            "object",
+            "class",
+            "def"
+          ],
+          "answer": "class"
+        },
+        {
+          "id": 40,
+          "text": "What is the correct extension for a C++ source file?",
+          "options": [
+            ".cp",
+            ".c++",
+            ".cpp",
+            ".c"
+          ],
+          "answer": ".cpp"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Java Programming",
+      "image": "https://cdn-icons-png.flaticon.com/512/5968/5968282.png",
+      "description": "Object-Oriented concepts and core Java syntax.",
+      "time_limit": 300,
+      "questions": [
+        {
+          "id": 41,
+          "text": "Which of these is NOT a primitive data type in Java?",
+          "options": [
+            "int",
+            "double",
+            "boolean",
+            "String"
+          ],
+          "answer": "String"
+        },
+        {
+          "id": 42,
+          "text": "What is the extension of a compiled Java class file?",
+          "options": [
+            ".java",
+            ".class",
+            ".jar",
+            ".exe"
+          ],
+          "answer": ".class"
+        },
+        {
+          "id": 43,
+          "text": "Which company originally developed Java?",
+          "options": [
+            "Sun Microsystems",
+            "Microsoft",
+            "Oracle",
+            "IBM"
+          ],
+          "answer": "Sun Microsystems"
+        },
+        {
+          "id": 44,
+          "text": "Which keyword is used to inherit a class in Java?",
+          "options": [
+            "implements",
+            "inherits",
+            "extends",
+            "using"
+          ],
+          "answer": "extends"
+        },
+        {
+          "id": 45,
+          "text": "What is the return type of a constructor?",
+          "options": [
+            "int",
+            "void",
+            "void or int",
+            "None of the above"
+          ],
+          "answer": "None of the above"
+        },
+        {
+          "id": 46,
+          "text": "In Java, what is the default value of a boolean?",
+          "options": [
+            "true",
+            "false",
+            "null",
+            "0"
+          ],
+          "answer": "false"
+        },
+        {
+          "id": 47,
+          "text": "Which method is the starting point for any Java program?",
+          "options": [
+            "start()",
+            "run()",
+            "main()",
+            "init()"
+          ],
+          "answer": "main()"
+        },
+        {
+          "id": 48,
+          "text": "Which keyword is used to define a constant in Java?",
+          "options": [
+            "const",
+            "final",
+            "static",
+            "fixed"
+          ],
+          "answer": "final"
+        },
+        {
+          "id": 49,
+          "text": "What is the size of 'int' in Java?",
+          "options": [
+            "16-bit",
+            "32-bit",
+            "64-bit",
+            "8-bit"
+          ],
+          "answer": "32-bit"
+        },
+        {
+          "id": 50,
+          "text": "Which of these is an IDE for Java?",
+          "options": [
+            "PyCharm",
+            "Eclipse",
+            "Visual Studio",
+            "Sublime"
+          ],
+          "answer": "Eclipse"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "C Programming",
+      "image": "https://cdn-icons-png.flaticon.com/512/3588/3588613.png",
+      "description": "Procedural programming and structured syntax in C.",
+      "time_limit": 300,
+      "questions": [
+        {
+          "id": 51,
+          "text": "Which keyword is used to define a constant in C?",
+          "options": [
+            "const",
+            "final",
+            "define",
+            "static"
+          ],
+          "answer": "const"
+        },
+        {
+          "id": 52,
+          "text": "Who is the father of C language?",
+          "options": [
+            "Steve Jobs",
+            "James Gosling",
+            "Dennis Ritchie",
+            "Rasmus Lerdorf"
+          ],
+          "answer": "Dennis Ritchie"
+        },
+        {
+          "id": 53,
+          "text": "Which of these is used for multi-line comments in C?",
+          "options": [
+            "//",
+            "/* */",
+            "#",
+            "--"
+          ],
+          "answer": "/* */"
+        },
+        {
+          "id": 54,
+          "text": "How do you declare a pointer in C?",
+          "options": [
+            "int &p",
+            "int *p",
+            "ptr int p",
+            "int p*"
+          ],
+          "answer": "int *p"
+        },
+        {
+          "id": 55,
+          "text": "Which function is used to read a character in C?",
+          "options": [
+            "scanf()",
+            "printf()",
+            "getchar()",
+            "read()"
+          ],
+          "answer": "getchar()"
+        },
+        {
+          "id": 56,
+          "text": "What is the format specifier for an integer in C?",
+          "options": [
+            "%d",
+            "%f",
+            "%c",
+            "%s"
+          ],
+          "answer": "%d"
+        },
+        {
+          "id": 57,
+          "text": "Which header file is needed for printf()?",
+          "options": [
+            "<conio.h>",
+            "<stdlib.h>",
+            "<stdio.h>",
+            "<math.h>"
+          ],
+          "answer": "<stdio.h>"
+        },
+        {
+          "id": 58,
+          "text": "What is the result of 5 / 2 in C (as integers)?",
+          "options": [
+            "2.5",
+            "2",
+            "3",
+            "0"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": 59,
+          "text": "Which keyword is used to return a value from a function?",
+          "options": [
+            "back",
+            "result",
+            "return",
+            "exit"
+          ],
+          "answer": "return"
+        },
+        {
+          "id": 60,
+          "text": "What is the maximum size of a 'char' in C?",
+          "options": [
+            "1 byte",
+            "2 bytes",
+            "4 bytes",
+            "8 bytes"
+          ],
+          "answer": "1 byte"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "JavaScript",
+      "image": "https://cdn-icons-png.flaticon.com/512/5968/5968292.png",
+      "description": "Dynamic web development and DOM manipulation.",
+      "time_limit": 300,
+      "questions": [
+        {
+          "id": 61,
+          "text": "Which symbol is used for comments in JavaScript?",
+          "options": [
+            "//",
+            "/* */",
+            "Both",
+            "#"
+          ],
+          "answer": "Both"
+        },
+        {
+          "id": 62,
+          "text": "Which method is used to write data into the browser console?",
+          "options": [
+            "print()",
+            "write()",
+            "console.log()",
+            "display()"
+          ],
+          "answer": "console.log()"
+        },
+        {
+          "id": 63,
+          "text": "Which keyword is used to define a constant in JS?",
+          "options": [
+            "let",
+            "var",
+            "const",
+            "def"
+          ],
+          "answer": "const"
+        },
+        {
+          "id": 64,
+          "text": "Which operator is used to compare both value and type?",
+          "options": [
+            "==",
+            "===",
+            "=",
+            "!="
+          ],
+          "answer": "==="
+        },
+        {
+          "id": 65,
+          "text": "How do you find the length of a string in JS?",
+          "options": [
+            "size()",
+            "count()",
+            "length",
+            "index()"
+          ],
+          "answer": "length"
+        },
+        {
+          "id": 66,
+          "text": "Which event occurs when a user clicks on an element?",
+          "options": [
+            "onmouseover",
+            "onclick",
+            "onchange",
+            "load"
+          ],
+          "answer": "onclick"
+        },
+        {
+          "id": 67,
+          "text": "What is the correct way to write an alert in JS?",
+          "options": [
+            "alertBox()",
+            "msg()",
+            "alert()",
+            "popup()"
+          ],
+          "answer": "alert()"
+        },
+        {
+          "id": 68,
+          "text": "Which function is used to convert a string to an integer?",
+          "options": [
+            "toInt()",
+            "Number()",
+            "parseInt()",
+            "cast()"
+          ],
+          "answer": "parseInt()"
+        },
+        {
+          "id": 69,
+          "text": "Which of these is a JavaScript framework?",
+          "options": [
+            "Django",
+            "React",
+            "Laravel",
+            "Flask"
+          ],
+          "answer": "React"
+        },
+        {
+          "id": 70,
+          "text": "What is the default value of an undefined variable?",
+          "options": [
+            "0",
+            "null",
+            "undefined",
+            "false"
+          ],
+          "answer": "undefined"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "SQL Database",
+      "image": "https://cdn-icons-png.flaticon.com/512/4248/4248443.png",
+      "description": "Relational database queries and management.",
+      "time_limit": 300,
+      "questions": [
+        {
+          "id": 71,
+          "text": "What does SQL stand for?",
+          "options": [
+            "Structured Query Language",
+            "Strong Quality Language",
+            "Structured Question List",
+            "Simple Query Link"
+          ],
+          "answer": "Structured Query Language"
+        },
+        {
+          "id": 72,
+          "text": "Which command is used to retrieve data from a database?",
+          "options": [
+            "GET",
+            "OPEN",
+            "SELECT",
+            "FETCH"
+          ],
+          "answer": "SELECT"
+        },
+        {
+          "id": 73,
+          "text": "Which SQL statement is used to update data?",
+          "options": [
+            "SAVE",
+            "UPDATE",
+            "MODIFY",
+            "CHANGE"
+          ],
+          "answer": "UPDATE"
+        },
+        {
+          "id": 74,
+          "text": "Which SQL statement is used to delete data?",
+          "options": [
+            "REMOVE",
+            "DROP",
+            "DELETE",
+            "TRUNCATE"
+          ],
+          "answer": "DELETE"
+        },
+        {
+          "id": 75,
+          "text": "Which clause is used to filter records?",
+          "options": [
+            "HAVING",
+            "GROUP BY",
+            "WHERE",
+            "ORDER BY"
+          ],
+          "answer": "WHERE"
+        },
+        {
+          "id": 76,
+          "text": "What is the default sort order for ORDER BY?",
+          "options": [
+            "Descending",
+            "Ascending",
+            "Random",
+            "Index"
+          ],
+          "answer": "Ascending"
+        },
+        {
+          "id": 77,
+          "text": "Which command is used to create a new table?",
+          "options": [
+            "GENERATE TABLE",
+            "BUILD TABLE",
+            "CREATE TABLE",
+            "NEW TABLE"
+          ],
+          "answer": "CREATE TABLE"
+        },
+        {
+          "id": 78,
+          "text": "Which constraint uniquely identifies each record?",
+          "options": [
+            "NOT NULL",
+            "UNIQUE",
+            "PRIMARY KEY",
+            "FOREIGN KEY"
+          ],
+          "answer": "PRIMARY KEY"
+        },
+        {
+          "id": 79,
+          "text": "How do you return all columns from 'Users'?",
+          "options": [
+            "SELECT all FROM Users",
+            "SELECT * FROM Users",
+            "SELECT Users",
+            "GET * FROM Users"
+          ],
+          "answer": "SELECT * FROM Users"
+        },
+        {
+          "id": 80,
+          "text": "Which SQL operator is used to search for a pattern?",
+          "options": [
+            "BETWEEN",
+            "LIKE",
+            "IN",
+            "IS"
+          ],
+          "answer": "LIKE"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "1781708606865",
+      "userId": "1781706268235",
+      "quizId": 3,
+      "quizTitle": "Cyber Security",
+      "score": 0,
+      "total": 10,
+      "feedback": [
+        {
+          "questionId": 21,
+          "text": "What does VPN stand for?",
+          "correctAnswer": "Virtual Private Network",
+          "isCorrect": false
+        },
+        {
+          "questionId": 22,
+          "text": "Which of the following is a strong password?",
+          "correctAnswer": "Blue@89#Sky!",
+          "isCorrect": false
+        },
+        {
+          "questionId": 23,
+          "text": "What is the primary goal of phishing?",
+          "correctAnswer": "Steal sensitive data",
+          "isCorrect": false
+        },
+        {
+          "questionId": 24,
+          "text": "Which protocol is used for secure web browsing?",
+          "correctAnswer": "HTTPS",
+          "isCorrect": false
+        },
+        {
+          "questionId": 25,
+          "text": "What is malware?",
+          "correctAnswer": "Malicious software",
+          "isCorrect": false
+        },
+        {
+          "questionId": 26,
+          "text": "What does '2FA' stand for?",
+          "correctAnswer": "Two Factor Authentication",
+          "isCorrect": false
+        },
+        {
+          "questionId": 27,
+          "text": "A 'firewall' in computer networking is used for?",
+          "correctAnswer": "Security",
+          "isCorrect": false
+        },
+        {
+          "questionId": 28,
+          "text": "Which of these is an example of an asymmetric encryption algorithm?",
+          "correctAnswer": "RSA",
+          "isCorrect": false
+        },
+        {
+          "questionId": 29,
+          "text": "Social engineering refers to?",
+          "correctAnswer": "Manipulating people",
+          "isCorrect": false
+        },
+        {
+          "questionId": 30,
+          "text": "What is the process of converting readable data into unreadable code?",
+          "correctAnswer": "Encryption",
+          "isCorrect": false
+        }
+      ],
+      "date": "2026-06-17T15:03:26.865Z"
+    },
+    {
+      "id": "1781708904979",
+      "userId": "1781706268235",
+      "quizId": 3,
+      "quizTitle": "Cyber Security",
+      "score": 3,
+      "total": 10,
+      "feedback": [
+        {
+          "questionId": 21,
+          "text": "What does VPN stand for?",
+          "userAnswer": "Visual Private Network",
+          "correctAnswer": "Virtual Private Network",
+          "isCorrect": false
+        },
+        {
+          "questionId": 22,
+          "text": "Which of the following is a strong password?",
+          "userAnswer": "Blue@89#Sky!",
+          "correctAnswer": "Blue@89#Sky!",
+          "isCorrect": true
+        },
+        {
+          "questionId": 23,
+          "text": "What is the primary goal of phishing?",
+          "userAnswer": "Clean viruses",
+          "correctAnswer": "Steal sensitive data",
+          "isCorrect": false
+        },
+        {
+          "questionId": 24,
+          "text": "Which protocol is used for secure web browsing?",
+          "userAnswer": "SMTP",
+          "correctAnswer": "HTTPS",
+          "isCorrect": false
+        },
+        {
+          "questionId": 25,
+          "text": "What is malware?",
+          "correctAnswer": "Malicious software",
+          "isCorrect": false
+        },
+        {
+          "questionId": 26,
+          "text": "What does '2FA' stand for?",
+          "userAnswer": "Timed Fast Access",
+          "correctAnswer": "Two Factor Authentication",
+          "isCorrect": false
+        },
+        {
+          "questionId": 27,
+          "text": "A 'firewall' in computer networking is used for?",
+          "userAnswer": "Storage",
+          "correctAnswer": "Security",
+          "isCorrect": false
+        },
+        {
+          "questionId": 28,
+          "text": "Which of these is an example of an asymmetric encryption algorithm?",
+          "userAnswer": "RSA",
+          "correctAnswer": "RSA",
+          "isCorrect": true
+        },
+        {
+          "questionId": 29,
+          "text": "Social engineering refers to?",
+          "userAnswer": "Manipulating people",
+          "correctAnswer": "Manipulating people",
+          "isCorrect": true
+        },
+        {
+          "questionId": 30,
+          "text": "What is the process of converting readable data into unreadable code?",
+          "userAnswer": "Compression",
+          "correctAnswer": "Encryption",
+          "isCorrect": false
+        }
+      ],
+      "date": "2026-06-17T15:08:24.979Z"
+    },
+    {
+      "id": "1781709101610",
+      "userId": "1781706268235",
+      "quizId": 2,
+      "quizTitle": "Python Programming",
+      "score": 0,
+      "total": 10,
+      "feedback": [
+        {
+          "questionId": 11,
+          "text": "What is the correct file extension for Python files?",
+          "userAnswer": ".pyt",
+          "correctAnswer": ".py",
+          "isCorrect": false
+        },
+        {
+          "questionId": 12,
+          "text": "How do you create a variable with the numeric value 5?",
+          "userAnswer": "x = int(5)",
+          "correctAnswer": "Both are correct",
+          "isCorrect": false
+        },
+        {
+          "questionId": 13,
+          "text": "What is the output of print(2**3)?",
+          "correctAnswer": "8",
+          "isCorrect": false
+        },
+        {
+          "questionId": 14,
+          "text": "Which method can be used to remove any whitespace from both the beginning and the end of a string?",
+          "correctAnswer": "strip()",
+          "isCorrect": false
+        },
+        {
+          "questionId": 15,
+          "text": "How do you start a for loop in Python?",
+          "correctAnswer": "for x in y:",
+          "isCorrect": false
+        },
+        {
+          "questionId": 16,
+          "text": "Which collection is ordered, changeable, and allows duplicate members?",
+          "correctAnswer": "List",
+          "isCorrect": false
+        },
+        {
+          "questionId": 17,
+          "text": "How do you insert items into a list?",
+          "correctAnswer": "append()",
+          "isCorrect": false
+        },
+        {
+          "questionId": 18,
+          "text": "Which statement is used to stop a loop?",
+          "correctAnswer": "break",
+          "isCorrect": false
+        },
+        {
+          "questionId": 19,
+          "text": "How do you define a function in Python?",
+          "correctAnswer": "def myFunction():",
+          "isCorrect": false
+        },
+        {
+          "questionId": 20,
+          "text": "What is the correct syntax to output 'Hello World' in Python?",
+          "correctAnswer": "print('Hello World')",
+          "isCorrect": false
+        }
+      ],
+      "date": "2026-06-17T15:11:41.610Z"
+    },
+    {
+      "id": "1781709228836",
+      "userId": "1781706268235",
+      "quizId": 3,
+      "quizTitle": "Cyber Security",
+      "score": 0,
+      "total": 10,
+      "feedback": [
+        {
+          "questionId": 21,
+          "text": "What does VPN stand for?",
+          "userAnswer": "Variable Public Network",
+          "correctAnswer": "Virtual Private Network",
+          "isCorrect": false
+        },
+        {
+          "questionId": 22,
+          "text": "Which of the following is a strong password?",
+          "userAnswer": "admin",
+          "correctAnswer": "Blue@89#Sky!",
+          "isCorrect": false
+        },
+        {
+          "questionId": 23,
+          "text": "What is the primary goal of phishing?",
+          "correctAnswer": "Steal sensitive data",
+          "isCorrect": false
+        },
+        {
+          "questionId": 24,
+          "text": "Which protocol is used for secure web browsing?",
+          "correctAnswer": "HTTPS",
+          "isCorrect": false
+        },
+        {
+          "questionId": 25,
+          "text": "What is malware?",
+          "correctAnswer": "Malicious software",
+          "isCorrect": false
+        },
+        {
+          "questionId": 26,
+          "text": "What does '2FA' stand for?",
+          "correctAnswer": "Two Factor Authentication",
+          "isCorrect": false
+        },
+        {
+          "questionId": 27,
+          "text": "A 'firewall' in computer networking is used for?",
+          "correctAnswer": "Security",
+          "isCorrect": false
+        },
+        {
+          "questionId": 28,
+          "text": "Which of these is an example of an asymmetric encryption algorithm?",
+          "correctAnswer": "RSA",
+          "isCorrect": false
+        },
+        {
+          "questionId": 29,
+          "text": "Social engineering refers to?",
+          "correctAnswer": "Manipulating people",
+          "isCorrect": false
+        },
+        {
+          "questionId": 30,
+          "text": "What is the process of converting readable data into unreadable code?",
+          "correctAnswer": "Encryption",
+          "isCorrect": false
+        }
+      ],
+      "date": "2026-06-17T15:13:48.836Z"
+    },
+    {
+      "id": "1781709248152",
+      "userId": "1781706268235",
+      "quizId": 2,
+      "quizTitle": "Python Programming",
+      "score": 1,
+      "total": 10,
+      "feedback": [
+        {
+          "questionId": 11,
+          "text": "What is the correct file extension for Python files?",
+          "userAnswer": ".py",
+          "correctAnswer": ".py",
+          "isCorrect": true
+        },
+        {
+          "questionId": 12,
+          "text": "How do you create a variable with the numeric value 5?",
+          "userAnswer": "x = 5",
+          "correctAnswer": "Both are correct",
+          "isCorrect": false
+        },
+        {
+          "questionId": 13,
+          "text": "What is the output of print(2**3)?",
+          "correctAnswer": "8",
+          "isCorrect": false
+        },
+        {
+          "questionId": 14,
+          "text": "Which method can be used to remove any whitespace from both the beginning and the end of a string?",
+          "correctAnswer": "strip()",
+          "isCorrect": false
+        },
+        {
+          "questionId": 15,
+          "text": "How do you start a for loop in Python?",
+          "correctAnswer": "for x in y:",
+          "isCorrect": false
+        },
+        {
+          "questionId": 16,
+          "text": "Which collection is ordered, changeable, and allows duplicate members?",
+          "correctAnswer": "List",
+          "isCorrect": false
+        },
+        {
+          "questionId": 17,
+          "text": "How do you insert items into a list?",
+          "correctAnswer": "append()",
+          "isCorrect": false
+        },
+        {
+          "questionId": 18,
+          "text": "Which statement is used to stop a loop?",
+          "correctAnswer": "break",
+          "isCorrect": false
+        },
+        {
+          "questionId": 19,
+          "text": "How do you define a function in Python?",
+          "correctAnswer": "def myFunction():",
+          "isCorrect": false
+        },
+        {
+          "questionId": 20,
+          "text": "What is the correct syntax to output 'Hello World' in Python?",
+          "correctAnswer": "print('Hello World')",
+          "isCorrect": false
+        }
+      ],
+      "date": "2026-06-17T15:14:08.152Z"
+    }
+  ]
+}

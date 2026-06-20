@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quizora | Results</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+</head>
+
+<body class="quiz-page">
+    <div class="glass-container" style="max-width: 900px; min-height: 80vh;">
+        <div
+            style="display: flex; flex-direction: column; align-items: center; gap: 20px; margin-bottom: 40px; width: 100%;">
+            <img id="resultTopicImg" src="" alt="Quiz Topic"
+                style="width: 100px; height: 100px; object-fit: contain; border-radius: 20px; background: #fff; padding: 15px; box-shadow: 0 8px 15px rgba(0,0,0,0.05); border: 1px solid #eee;">
+            <h1 id="resultQuizTitle" style="font-size: 2.2rem; font-weight: 800; color: var(--text-main);">Quiz
+                Completed!</h1>
+        </div>
+
+        <div class="score-circle" style="margin: 0 auto 40px;">
+            <span class="score-value" id="finalScore" style="font-size: 3.5rem; line-height: 1;">00</span>
+            <span class="score-label" id="scoreTotal" style="font-size: 1rem; margin-top: 5px;">out of 10</span>
+        </div>
+
+        <h2 id="resultMsg"
+            style="margin-bottom: 50px; text-align: center; font-weight: 700; font-size: 1.8rem; color: var(--primary);">
+            Excellent Work!</h2>
+
+        <div id="reviewSection" style="max-width: 750px; margin: 0 auto; text-align: left; width: 100%;">
+            <h3 style="margin-bottom: 25px; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px; font-weight: 700;">
+                Detailed Performance Review</h3>
+            <!-- Review items dynamic -->
+        </div>
+
+        <div
+            style="margin-top: 60px; display: flex; flex-direction: column; align-items: center; gap: 15px; width: 100%;">
+            <button onclick="window.location.href='dashboard.html?tab=quiz'" class="btn-primary"
+                style="width: 100%; max-width: 400px; padding: 18px; font-size: 1.2rem; font-weight: 700; border-radius: 15px; box-shadow: 0 10px 20px rgba(99, 102, 241, 0.2);">
+                Back to Quizzes
+            </button>
+            <button onclick="window.location.href='dashboard.html?tab=profile'" class="btn-primary"
+                style="width: 100%; max-width: 400px; padding: 18px; font-size: 1.2rem; font-weight: 700; border-radius: 15px; background: rgba(255,255,255,0.1); border: 2px solid var(--primary); color: var(--primary); box-shadow: none;">
+                View My History & Stats
+            </button>
+        </div>
+    </div>
+    </div>
+
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const resultId = urlParams.get('id');
+
+        async function loadResults() {
+            const res = await fetch(`/api/results/${resultId}`, {
+                headers: { 'Authorization': `Bearer ${localStorage.getItem('token')}` }
+            });
+            const data = await res.json();
+
+            // Fetch quiz image
+            const quizRes = await fetch(`/api/quizzes/${data.quizId}`, {
+                headers: { 'Authorization': `Bearer ${localStorage.getItem('token')}` }
+            });
+            const quizData = await quizRes.json();
+            document.getElementById('resultTopicImg').src = quizData.image || 'assets/login-bg.png';
+            document.getElementById('resultQuizTitle').innerText = quizData.title;
+
+            document.getElementById('finalScore').innerText = data.score;
+            document.getElementById('scoreTotal').innerText = `out of ${data.total}`;
+
+            const percentage = (data.score / data.total) * 100;
+            let msg = "";
+            if (percentage === 100) {
+                msg = "Perfect Score! You're a Genius! 🌟💎";
+                confetti({ particleCount: 200, spread: 90, origin: { y: 0.6 } });
+            } else if (percentage >= 80) {
+                msg = "Outstanding Performance! 🏆✨";
+                confetti({ particleCount: 150, spread: 70, origin: { y: 0.6 } });
+            } else if (percentage >= 50) {
+                msg = "Well Done! You've got great potential! 👍🚀";
+                confetti({ particleCount: 50, spread: 50, origin: { y: 0.7 } });
+            } else {
+                msg = "Keep Pushing! Every mistake is a lesson. 💪📚";
+            }
+            document.getElementById('resultMsg').innerText = msg;
+
+            const reviewContainer = document.getElementById('reviewSection');
+            reviewContainer.innerHTML = data.feedback.map((item, idx) => `
+                <div class="review-item ${item.isCorrect ? 'correct' : 'wrong'}">
+                    <p class="review-q">${idx + 1}. ${item.text || item.questionText}</p>
+                    <div class="review-ans">
+                        <div style="margin-bottom: 8px;">
+                            <span style="color: var(--text-dim);">Your Answer:</span> 
+                            <span class="${item.isCorrect ? 'text-correct' : 'text-wrong'}" style="font-weight: 600;">${item.userAnswer || 'Skipped'}</span>
+                        </div>
+                        <div style="padding: 10px; background: rgba(34, 197, 94, 0.1); border-radius: 8px; border: 1px dashed var(--correct);">
+                            <span style="color: var(--correct); font-weight: 600;">✅ Correct Answer:</span> 
+                            <span class="text-correct" style="font-weight: 600;">${item.correctAnswer}</span>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        loadResults();
+    </script>
+</body>
+
+</html>
